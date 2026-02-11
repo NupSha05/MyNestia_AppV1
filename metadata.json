@@ -1,0 +1,8 @@
+
+{
+  "name": "MyNestia",
+  "description": "Match Right. Move Right. A vibrant Delhi-centric roommate and property discovery platform for students and professionals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
